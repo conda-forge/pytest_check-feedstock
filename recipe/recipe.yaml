@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytest-check-meta
-  version: "3.2.1"
+  version: "3.3.0"
 
 recipe:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/pytest-check/pytest_check-${{ version }}.tar.gz
-  sha256: 9be77adfa8934fbd7f614515b612bff7b7d2578d56ab5c688acc8ab69d2d262c
+  sha256: a654c2079abca0fe3a0047d13fffdf9e575e06945fe6996ce7c96b0016a90ba5
 
 build:
   number: 0
